@@ -1,0 +1,215 @@
+{
+  "diseases": [
+    {
+      "name": "diabetes",
+      "aliases": ["diabetes mellitus", "diabetic", "dm"],
+      "type": "disease"
+    },
+    {
+      "name": "hypertension",
+      "aliases": ["high blood pressure", "htn", "elevated blood pressure"],
+      "type": "disease"
+    },
+    {
+      "name": "asthma",
+      "aliases": ["bronchial asthma", "asthmatic"],
+      "type": "disease"
+    },
+    {
+      "name": "arthritis",
+      "aliases": ["joint inflammation", "arthritic"],
+      "type": "disease"
+    },
+    {
+      "name": "copd",
+      "aliases": ["chronic obstructive pulmonary disease", "chronic bronchitis", "emphysema"],
+      "type": "disease"
+    },
+    {
+      "name": "pneumonia",
+      "aliases": ["lung infection", "pneumonic"],
+      "type": "disease"
+    },
+    {
+      "name": "influenza",
+      "aliases": ["flu", "influenza virus"],
+      "type": "disease"
+    },
+    {
+      "name": "migraine",
+      "aliases": ["migraine headache", "migraines"],
+      "type": "disease"
+    },
+    {
+      "name": "depression",
+      "aliases": ["major depressive disorder", "clinical depression", "mdd"],
+      "type": "disease"
+    },
+    {
+      "name": "anxiety",
+      "aliases": ["anxiety disorder", "generalized anxiety disorder", "gad"],
+      "type": "disease"
+    },
+    {
+      "name": "stroke",
+      "aliases": ["cerebrovascular accident", "cva", "brain attack"],
+      "type": "disease"
+    },
+    {
+      "name": "heart disease",
+      "aliases": ["cardiovascular disease", "coronary artery disease", "cad", "heart condition"],
+      "type": "disease"
+    },
+    {
+      "name": "cancer",
+      "aliases": ["malignancy", "tumor", "carcinoma"],
+      "type": "disease"
+    },
+    {
+      "name": "obesity",
+      "aliases": ["overweight", "excessive weight"],
+      "type": "disease"
+    },
+    {
+      "name": "osteoporosis",
+      "aliases": ["bone loss", "brittle bones"],
+      "type": "disease"
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "fever",
+      "aliases": ["high temperature", "pyrexia", "febrile"],
+      "type": "symptom"
+    },
+    {
+      "name": "headache",
+      "aliases": ["head pain", "cephalgia"],
+      "type": "symptom"
+    },
+    {
+      "name": "fatigue",
+      "aliases": ["tiredness", "exhaustion", "weakness", "lethargy"],
+      "type": "symptom"
+    },
+    {
+      "name": "nausea",
+      "aliases": ["queasiness", "sick to stomach", "nauseated"],
+      "type": "symptom"
+    },
+    {
+      "name": "cough",
+      "aliases": ["coughing", "persistent cough"],
+      "type": "symptom"
+    },
+    {
+      "name": "shortness of breath",
+      "aliases": ["dyspnea", "breathlessness", "difficulty breathing", "sob"],
+      "type": "symptom"
+    },
+    {
+      "name": "chest pain",
+      "aliases": ["chest discomfort", "thoracic pain"],
+      "type": "symptom"
+    },
+    {
+      "name": "dizziness",
+      "aliases": ["vertigo", "lightheadedness", "dizzy"],
+      "type": "symptom"
+    },
+    {
+      "name": "abdominal pain",
+      "aliases": ["stomach pain", "belly pain", "stomach ache"],
+      "type": "symptom"
+    },
+    {
+      "name": "vomiting",
+      "aliases": ["throwing up", "emesis"],
+      "type": "symptom"
+    },
+    {
+      "name": "diarrhea",
+      "aliases": ["loose stools", "frequent bowel movements"],
+      "type": "symptom"
+    },
+    {
+      "name": "constipation",
+      "aliases": ["difficulty passing stool", "infrequent bowel movements"],
+      "type": "symptom"
+    },
+    {
+      "name": "rash",
+      "aliases": ["skin rash", "skin eruption", "dermatitis"],
+      "type": "symptom"
+    },
+    {
+      "name": "joint pain",
+      "aliases": ["arthralgia", "joint ache"],
+      "type": "symptom"
+    },
+    {
+      "name": "muscle pain",
+      "aliases": ["myalgia", "muscle ache", "muscle soreness"],
+      "type": "symptom"
+    },
+    {
+      "name": "swelling",
+      "aliases": ["edema", "inflammation", "puffiness"],
+      "type": "symptom"
+    },
+    {
+      "name": "insomnia",
+      "aliases": ["sleeplessness", "difficulty sleeping", "trouble sleeping"],
+      "type": "symptom"
+    },
+    {
+      "name": "confusion",
+      "aliases": ["disorientation", "mental confusion"],
+      "type": "symptom"
+    },
+    {
+      "name": "weight loss",
+      "aliases": ["losing weight", "unintentional weight loss"],
+      "type": "symptom"
+    },
+    {
+      "name": "weight gain",
+      "aliases": ["gaining weight", "increased weight"],
+      "type": "symptom"
+    }
+  ],
+  "abbreviations": {
+    "bp": "blood pressure",
+    "dm": "diabetes mellitus",
+    "htn": "hypertension",
+    "copd": "chronic obstructive pulmonary disease",
+    "cad": "coronary artery disease",
+    "cva": "cerebrovascular accident",
+    "mdd": "major depressive disorder",
+    "gad": "generalized anxiety disorder",
+    "sob": "shortness of breath",
+    "mi": "myocardial infarction",
+    "chf": "congestive heart failure",
+    "afib": "atrial fibrillation",
+    "uti": "urinary tract infection",
+    "uri": "upper respiratory infection",
+    "gerd": "gastroesophageal reflux disease",
+    "ibs": "irritable bowel syndrome",
+    "ckd": "chronic kidney disease",
+    "esrd": "end-stage renal disease",
+    "ra": "rheumatoid arthritis",
+    "oa": "osteoarthritis",
+    "ms": "multiple sclerosis",
+    "als": "amyotrophic lateral sclerosis",
+    "adhd": "attention deficit hyperactivity disorder",
+    "ptsd": "post-traumatic stress disorder",
+    "ocd": "obsessive-compulsive disorder",
+    "dvt": "deep vein thrombosis",
+    "pe": "pulmonary embolism",
+    "tb": "tuberculosis",
+    "hiv": "human immunodeficiency virus",
+    "aids": "acquired immunodeficiency syndrome",
+    "std": "sexually transmitted disease",
+    "sti": "sexually transmitted infection"
+  }
+}
